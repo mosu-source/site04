@@ -1,0 +1,14 @@
+@charset "utf-8";
+
+
+body {
+  background-color: litecolor;
+}
+
+
+h1 {
+  text-align: uppercase;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  
+}
