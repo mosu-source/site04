@@ -2,7 +2,7 @@
 
 
 body {
-  background-color: litecolor;
+  background-color: lightgray;
 }
 
 
@@ -11,4 +11,10 @@ h1 {
   margin-top: 50px;
   margin-bottom: 50px;
   
+}
+
+
+p {
+
+  text-align: center;
 }
